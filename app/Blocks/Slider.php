@@ -9,11 +9,11 @@ use App\Support\SectionClasses;
 
 class Slider extends Block
 {
-	public $name = 'Slider';
+	public $name = 'Kafelki produktów';
 	public $description = 'slider';
 	public $slug = 'slider';
 	public $category = 'formatting';
-	public $icon = 'image-flip-horizontal';
+	public $icon = 'grid-view';
 	public $keywords = ['slider', 'tresc', 'zdjecie'];
 	public $mode = 'edit';
 	public $supports = [
@@ -31,10 +31,10 @@ class Slider extends Block
 			->addTab('Treści', ['placement' => 'top'])
 			->addText('slider_title', ['label' => 'Nagłówek sekcji'])
 			->addRepeater('r_slider', [
-				'label' => 'Slajdy',
+				'label' => 'Kafelki',
 				'layout' => 'table',
 				'min' => 1,
-				'button_label' => 'Dodaj slajd',
+				'button_label' => 'Dodaj kafelek',
 			])
 			->addImage('image', [
 				'label' => 'Zdjęcie',

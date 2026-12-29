@@ -111,6 +111,7 @@ body {
 	--img-3xl: 664px;
 
 	--section-gap: 40px;
+	--section-inset: 40px;
 	--m-title: 16px;
 	--m-header: 16px;
 	--m-btn: 32px;
@@ -275,6 +276,13 @@ body {
 	}
 }
 
+/* Jasne sekcje jako boks na ciemnym tle strony – nie dochodzą do krawędzi */
+.section-white,
+.section-gradient-light {
+	margin-inline: var(--section-inset);
+	border-radius: var(--radius-img);
+}
+
 .section-white {
 	background-color: #fff;
 	padding: var(--smt) 0;
@@ -427,14 +435,6 @@ body {
 	.accordion-label,
 	.__txt {
 		color: #fff;
-	}
-
-	.btn-primary {
-		background: var(--color-secondary);
-	}
-
-	.btn-primary:hover {
-		background: var(--color-secondary-hover);
 	}
 
 	.__tile {
@@ -970,7 +970,8 @@ h6,
 }
 
 #mobile-menu-panel {
-	li a {
+	li a,
+	.nav-mobile > li > button {
 		color: #FFF;
 		font-size: 20px;
 		font-weight: 300;
@@ -1582,6 +1583,7 @@ footer {
 @media only screen and (max-width: 640px) {
 	:root {
 		--smt: 56px;
+		--section-inset: 16px;
 		--img-m: 240px;
 		--img-l: 240px;
 		--img-2xl: 320px;

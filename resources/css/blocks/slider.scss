@@ -1,13 +1,5 @@
 .b-slider {
-	.slider-standard .swiper-wrapper {
-		align-items: stretch;
-	}
-
-	.slider-standard .swiper-slide {
-		height: auto;
-	}
-
-	.swiper-slide :where(h1, h2, h3, h4, h5, h6, p, b, strong, i, ul, ul li, a) {
+	.__card :where(h1, h2, h3, h4, h5, h6, p, b, strong, i, ul, ul li, a) {
 		color: var(--color-body) !important;
 	}
 }

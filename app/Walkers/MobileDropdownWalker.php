@@ -58,7 +58,7 @@ class MobileDropdownWalker extends Walker_Nav_Menu
             // W zwiniętym menu kliknięcie przekierowuje na stronę nadrzędną.
             $output .= '<button @click="menuOpen ? open = !open : window.location.href = ' . esc_attr(wp_json_encode($item->url)) . '" :aria-expanded="open" ' . $title_attr . ' :class="menuOpen ? \'pr-8\' : \'justify-center\'" class="flex items-center gap-3 w-full py-1 text-left relative">';
             $output .= $icon_markup;
-            $title_class = $depth === 0 ? '!text-white !text-xl hover:!text-primary-400' : '!text-white hover:!text-primary-400';
+            $title_class = '!text-white hover:!text-primary-400';
             $output .= '<span x-show="menuOpen" class="' . $title_class . '">' . esc_html($item->title) . '</span>';
             
             // Pozycjonujemy strzałkę absolutnie wewnątrz przycisku

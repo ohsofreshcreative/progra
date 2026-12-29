@@ -37,7 +37,7 @@
 				</div>
 				<x-button
 					href="#dojazd"
-					variant="secondary"
+					variant="primary"
 					class="mt-6"
 					data-gsap-element="btn">
 					Sprawdź lokalizacje

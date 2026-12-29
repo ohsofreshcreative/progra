@@ -1,25 +1,10 @@
 {
-  "_navigation-_Ms0R5o1.css": {
-    "file": "assets/navigation-_Ms0R5o1.css",
-    "src": "_navigation-_Ms0R5o1.css"
-  },
-  "_swiper-Ds3omFCz.js": {
-    "file": "assets/swiper-Ds3omFCz.js",
-    "name": "swiper",
-    "css": [
-      "assets/swiper-HzbfsHSZ.css"
-    ]
-  },
-  "_swiper-HzbfsHSZ.css": {
-    "file": "assets/swiper-HzbfsHSZ.css",
-    "src": "_swiper-HzbfsHSZ.css"
-  },
   "editor.deps.json": {
     "file": "assets/editor.deps-DxpY22xl.json",
     "src": "editor.deps.json"
   },
   "resources/css/app.css": {
-    "file": "assets/app-CGUke7Nb.css",
+    "file": "assets/app-CDT8861f.css",
     "name": "app",
     "names": [
       "app.css"
@@ -36,7 +21,7 @@
     ]
   },
   "resources/css/editor.css": {
-    "file": "assets/editor-Bq7Y5ckV.css",
+    "file": "assets/editor-BUEYRLfP.css",
     "name": "editor",
     "names": [
       "editor.css"
@@ -77,16 +62,14 @@
     "src": "resources/images/pointer.svg"
   },
   "resources/js/app.js": {
-    "file": "assets/app-TqElbgYL.js",
+    "file": "assets/app-Cqt8wUwv.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
     "dynamicImports": [
       "resources/js/blocks/reviews.js",
       "resources/js/blocks/tabs.js",
-      "resources/js/blocks/slider.js",
-      "resources/js/blocks/catalogues.js",
-      "resources/js/blocks/industries.js"
+      "resources/js/blocks/catalogues.js"
     ]
   },
   "resources/js/blocks/catalogues.js": {
@@ -95,38 +78,13 @@
     "src": "resources/js/blocks/catalogues.js",
     "isDynamicEntry": true
   },
-  "resources/js/blocks/industries.js": {
-    "file": "assets/industries-C76q2zkc.js",
-    "name": "industries",
-    "src": "resources/js/blocks/industries.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "_swiper-Ds3omFCz.js"
-    ],
-    "css": [
-      "assets/navigation-_Ms0R5o1.css"
-    ]
-  },
   "resources/js/blocks/reviews.js": {
-    "file": "assets/reviews-DlyauqlP.js",
+    "file": "assets/reviews-Cec2dUUp.js",
     "name": "reviews",
     "src": "resources/js/blocks/reviews.js",
     "isDynamicEntry": true,
-    "imports": [
-      "_swiper-Ds3omFCz.js"
-    ],
     "css": [
-      "assets/reviews-ZQCciRw_.css",
-      "assets/navigation-_Ms0R5o1.css"
-    ]
-  },
-  "resources/js/blocks/slider.js": {
-    "file": "assets/slider-DsKl_8mD.js",
-    "name": "slider",
-    "src": "resources/js/blocks/slider.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "_swiper-Ds3omFCz.js"
+      "assets/reviews-UScTrRJn.css"
     ]
   },
   "resources/js/blocks/tabs.js": {

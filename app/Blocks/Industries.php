@@ -13,8 +13,8 @@ class Industries extends Block
 	public $description = 'industries';
 	public $slug = 'industries';
 	public $category = 'formatting';
-	public $icon = 'slides';
-	public $keywords = ['industries', 'slider'];
+	public $icon = 'grid-view';
+	public $keywords = ['industries', 'kafelki'];
 	public $mode = 'auto';
 	public $supports = [
 		'align' => false,
@@ -38,11 +38,11 @@ class Industries extends Block
 				'return_format' => 'array',
 			])
 			->addRepeater('r_industries', [
-				'label' => 'Slajdy',
+				'label' => 'Kafelki',
 				'layout' => 'table',
 				'min' => 1,
 				'max' => 12,
-				'button_label' => 'Dodaj slajd'
+				'button_label' => 'Dodaj kafelek'
 			])
 			->addImage('image', [
 				'label' => 'Zdjęcie',

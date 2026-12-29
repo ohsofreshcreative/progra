@@ -46,7 +46,7 @@
 						</picture>
 					</figure>
 					@endif
-					<p class="text-h6 text-body!">{{ $item['title'] }}</p>
+					<p class="text-h7 text-body! line-clamp-2" title="{{ $item['title'] }}">{{ $item['title'] }}</p>
 				</div>
 				<div class="inline-buttons">
 					<x-button :href="$item['url']" variant="primary-small">Sprawdź</x-button>
